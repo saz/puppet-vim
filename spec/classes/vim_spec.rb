@@ -12,8 +12,6 @@ describe 'vim', type: :class do
       it { is_expected.to create_class('vim') }
       it { is_expected.to contain_class('vim::params') }
 
-      puts "Testing #{os} (#{facts[:os]['family']})"
-
       case facts[:os]['family']
       when 'Debian'
 
